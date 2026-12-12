@@ -1,0 +1,137 @@
+{
+  "name": "UrbanMarket · Purchase Predictor",
+  "target": "Compra",
+  "negative": "No compra",
+  "positive": "Compra",
+  "intercept": -3.6249,
+  "cutoff": 0.5,
+  "variables": [
+    {
+      "name": "Edad",
+      "label": "Edad",
+      "coef": -0.021,
+      "default": 42,
+      "p": "<.001",
+      "min": 18,
+      "max": 75,
+      "step": 1,
+      "type": "numeric"
+    },
+    {
+      "name": "Ingresos",
+      "label": "Ingresos mensuales (€)",
+      "coef": 7.83e-05,
+      "default": 2000,
+      "p": "0.318",
+      "min": 700,
+      "max": 6500,
+      "step": 1,
+      "type": "numeric"
+    },
+    {
+      "name": "Visitas_web",
+      "label": "Visitas web",
+      "coef": 0.1568,
+      "default": 5,
+      "p": "<.001",
+      "min": 0,
+      "max": 13,
+      "step": 1,
+      "type": "numeric"
+    },
+    {
+      "name": "Compras_previas",
+      "label": "Compras previas",
+      "coef": 0.307,
+      "default": 2,
+      "p": "<.001",
+      "min": 0,
+      "max": 8,
+      "step": 1,
+      "type": "numeric"
+    },
+    {
+      "name": "Descuento",
+      "label": "Descuento (%)",
+      "coef": 0.0489,
+      "default": 10,
+      "p": "<.001",
+      "min": 0,
+      "max": 25,
+      "step": 1,
+      "type": "numeric"
+    },
+    {
+      "name": "Satisfaccion",
+      "label": "Satisfacción",
+      "coef": 0.2385,
+      "default": 7,
+      "p": "<.001",
+      "min": 2,
+      "max": 10,
+      "step": 1,
+      "type": "numeric"
+    },
+    {
+      "name": "Email_abierto",
+      "label": "Email abierto",
+      "coef": 0.8966,
+      "default": "1",
+      "p": "<.001",
+      "min": 0,
+      "max": 1,
+      "step": 1,
+      "type": "category",
+      "levels": {
+        "0": 0,
+        "1": 0.8966
+      },
+      "reference": "0",
+      "labels": {
+        "0": "No",
+        "1": "Sí"
+      }
+    },
+    {
+      "name": "Competencia",
+      "label": "Presencia de competencia",
+      "coef": -0.7233,
+      "default": "0",
+      "p": "<.001",
+      "min": 0,
+      "max": 1,
+      "step": 1,
+      "type": "category",
+      "levels": {
+        "0": 0,
+        "1": -0.7233
+      },
+      "reference": "0",
+      "labels": {
+        "0": "No",
+        "1": "Sí"
+      }
+    },
+    {
+      "name": "Antiguedad",
+      "label": "Antigüedad (meses)",
+      "coef": 0.000578,
+      "default": 38,
+      "p": "0.867",
+      "min": 1,
+      "max": 72,
+      "step": 1,
+      "type": "numeric"
+    }
+  ],
+  "fit": {
+    "N": 1000,
+    "Desvianza": 1149,
+    "AIC": 1169,
+    "R² McFadden": 0.133,
+    "χ²": 177,
+    "gl": 9,
+    "p": "<.001"
+  },
+  "evaluation": "Muestra de estimación (jamovi)"
+}
